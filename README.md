@@ -1,5 +1,5 @@
 # Ex04 Time Table
-## Date:
+## Date: 17/11/2026
 
 ## AIM
 To write a html webpage page to display your slot timetable.
@@ -34,7 +34,8 @@ Execute the program using runserver command.
         <title>my website</title>
     </head>
     <body>
-        <img src="logo.png"   width="1100" >
+        <img src="/static/logo.png" height="104" width="634" hspace="374" >
+        <caption><h2 align = " center">slot timetable - MOHAMED MANSOOR(26018120)</h2></caption>
         <table  border="1" align="center" bgcolor="lightblue" >
             <tr>
                 <th bgcolor="yellow">time and days</th>
@@ -135,11 +136,11 @@ Execute the program using runserver command.
             </tr>
         </table>
     </body>
-</html>
+</html><
 ```
 
 ## OUTPUT
-![alt text](image-3.png)
+![alt text](image-4.png)
 
 
 ## RESULT
